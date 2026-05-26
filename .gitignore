@@ -1,0 +1,15 @@
+# Raster and generated data
+data/raw/
+data/interim/
+outputs/*.tif
+*.tif
+
+# Model artifacts
+*.pt
+*.pth
+
+# Python cache and environments
+__pycache__/
+*.py[cod]
+.venv/
+
